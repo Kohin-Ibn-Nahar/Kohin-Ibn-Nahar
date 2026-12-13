@@ -18,10 +18,10 @@
 ---
 
 
-## <h2 align="center">◈ ABOUT ME</h2>
+## ◈ ABOUT ME
 
 <p align="center">
-  <img src="https://img.shields.io/badge/WHO%20AM%20I-Full%20Stack%20Developer-9B5DE5?style=for-the-badge&labelColor=090014"/>
+  <img src="https://img.shields.io/badge/FOCUS-AI%20%26%20MACHINE%20LEARNING-9B5DE5?style=for-the-badge&labelColor=090014"/>
 </p>
 
 <p align="center">
@@ -62,57 +62,62 @@
 <p align="center">
   <img src="https://img.shields.io/badge/BUILD-8A2BE2?style=flat-square"/>
   <img src="https://img.shields.io/badge/LEARN-8A2BE2?style=flat-square"/>
-  <img src="https://img.shields.io/badge-INNOVATE-8A2BE2?style=flat-square"/>
+  <img src="https://img.shields.io/badge/INNOVATE-8A2BE2?style=flat-square"/>
 </p>
 
 <img src="assets/coding-animation.svg" alt="Animated coding terminal" width="100%" />
 
 
-## ◈ Tech Stack
+
+## ◈ TECH STACK
 
 <p align="center">
-  <!-- Programming Languages -->
-  <img src="https://img.shields.io/badge/C-8A2BE2?style=for-the-badge&logo=c&logoColor=white"/>
-  <img src="https://img.shields.io/badge/C%2B%2B-8A2BE2?style=for-the-badge&logo=cplusplus&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CSS3-8A2BE2?style=for-the-badge&logo=css3&logoColor=white"/>
-  <img src="https://img.shields.io/badge/HTML5-8A2BE2?style=for-the-badge&logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Java-8A2BE2?style=for-the-badge&logo=openjdk&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-8A2BE2?style=for-the-badge&logo=javascript&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Python-8A2BE2?style=for-the-badge&logo=python&logoColor=white"/>
-
-  <br/>
-
-  <!-- Frameworks & Libraries -->
-  <img src="https://img.shields.io/badge/Node.js-8A2BE2?style=for-the-badge&logo=node.js&logoColor=white"/>
-  <img src="https://img.shields.io/badge/React-8A2BE2?style=for-the-badge&logo=react&logoColor=white"/>
-  <img src="https://img.shields.io/badge/React_Router-8A2BE2?style=for-the-badge&logo=reactrouter&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Pandas-8A2BE2?style=for-the-badge&logo=pandas&logoColor=white"/>
-
-  <br/>
-
-  <!-- Database & Backend -->
-  <img src="https://img.shields.io/badge/MongoDB-8A2BE2?style=for-the-badge&logo=mongodb&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MySQL-8A2BE2?style=for-the-badge&logo=mysql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Oracle-8A2BE2?style=for-the-badge&logo=oracle&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Firebase-8A2BE2?style=for-the-badge&logo=firebase&logoColor=white"/>
-
-  <br/>
-
-  <!-- Tools & Design -->
-  <img src="https://img.shields.io/badge/GitHub-8A2BE2?style=for-the-badge&logo=github&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Arduino-8A2BE2?style=for-the-badge&logo=arduino&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Adobe_Photoshop-8A2BE2?style=for-the-badge&logo=adobephotoshop&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Canva-8A2BE2?style=for-the-badge&logo=canva&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Figma-8A2BE2?style=for-the-badge&logo=figma&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Sketch-8A2BE2?style=for-the-badge&logo=sketch&logoColor=white"/>
-
-  <br/>
-
-  <!-- Documentation -->
-  <img src="https://img.shields.io/badge/LaTeX-8A2BE2?style=for-the-badge&logo=latex&logoColor=white"/>
+  <i>Tools and technologies I use to build, create, and explore.</i>
 </p>
 
-### <h2 align="center">◈ TECHNOLOGY ARSENAL</h2>
+<h3 align="center">⌘ Programming Languages</h3>
+<p align="center">
+  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black"/>
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+</p>
+
+<h3 align="center">◈ Web Development</h3>
+<p align="center">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white"/>
+  <img src="https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=reactrouter&logoColor=white"/>
+</p>
+
+<h3 align="center">◈ Database & Backend</h3>
+<p align="center">
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black"/>
+</p>
+
+<h3 align="center">◈ Data & Hardware</h3>
+<p align="center">
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white"/>
+</p>
+
+<h3 align="center">◈ Tools & Design</h3>
+<p align="center">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Sketch-F7B500?style=for-the-badge&logo=sketch&logoColor=black"/>
+  <img src="https://img.shields.io/badge/LaTeX-008080?style=for-the-badge&logo=latex&logoColor=white"/>
+</p>
+
+## ◈ TECHNOLOGY ARSENAL
 
 <p align="center">
   <i>Technologies I use, explore, and continuously learn.</i>
@@ -178,7 +183,7 @@
   </tr>
 </table>
 
-## ◈ GitHub Overview
+## ◈ GITHUB OVERVIEW
 
 <div align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=kohin-ibn-nahar&show_icons=true&hide_border=true&bg_color=090014&title_color=B388FF&icon_color=9B5DE5&text_color=E9DFFF&ring_color=9B5DE5" alt="GitHub statistics" />
@@ -191,7 +196,7 @@
 
 
 
-## <h2 align="center">◈ CURRENTLY EXPLORING</h2>
+## ◈ CURRENTLY EXPLORING
 
 <p align="center">
   <i>Always learning. Always building. Always evolving.</i>
@@ -224,7 +229,7 @@
   <b>BUILD</b> &nbsp; ◆ &nbsp; <b>EXPLORE</b> &nbsp; ◆ &nbsp; <b>EVOLVE</b>
 </p>
 
-## ◈ Connect
+## ◈ CONNECT
 
 <div align="center">
 
