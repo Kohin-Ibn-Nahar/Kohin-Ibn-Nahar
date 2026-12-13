@@ -21,7 +21,7 @@
 ## ◈ ABOUT ME
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=22&duration=1&pause=999999&color=A970FF&center=true&vCenter=true&width=400&height=40&lines=%E2%97%88+INNOVATION+DRIVEN" alt="Innovation Driven"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=22&duration=1&pause=999999&color=A970FF&center=true&vCenter=true&width=400&height=40&lines=%E2%9F%A1+INNOVATION+DRIVEN" alt="Innovation Driven"/>
 </p>
 
 <p align="center">
