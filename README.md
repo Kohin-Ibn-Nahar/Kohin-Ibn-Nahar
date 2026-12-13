@@ -7,8 +7,8 @@
 ### `Full Stack Developer` · `Lifelong Learner` · `Problem Solver`
 
 <p>
-  <img src="https://img.shields.io/badge/FOCUS-Full%20Stack%20Development-8A2BE2?style=for-the-badge&labelColor=090014" />
-  <img src="https://img.shields.io/badge/INTEREST-AI%20Enthusiast-9B5DE5?style=for-the-badge&labelColor=090014" />
+  <img src="https://img.shields.io/badge/FOCUS-Full%20Stack%20Development-5B3A8A?style=for-the-badge&labelColor=090014" />
+  <img src="https://img.shields.io/badge/INTEREST-AI%20Enthusiast-C77DFF?style=for-the-badge&labelColor=090014" />
 </p>
 
 [![GitHub](https://img.shields.io/badge/GitHub-kohin--ibn--nahar-181717?style=for-the-badge&logo=github)](https://github.com/kohin-ibn-nahar)
@@ -21,7 +21,7 @@
 ## ◈ ABOUT ME
 
 <p align="center">
-  <img src="https://img.shields.io/badge/✧_BUILDING_BEYOND_LIMITS-9B5DE5?style=for-the-badge&labelColor=090014"/>
+  <img src="https://img.shields.io/badge/◈_INNOVATION_DRIVEN-243B80?style=flat&labelColor=transparent"/>
 </p>
 
 <p align="center">
