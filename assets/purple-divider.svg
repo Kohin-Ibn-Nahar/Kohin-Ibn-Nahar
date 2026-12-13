@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 28" role="img" aria-label="Purple neon divider">
+ <defs><linearGradient id="g"><stop stop-color="#090014" stop-opacity="0"/><stop offset=".5" stop-color="#c084fc"/><stop offset="1" stop-color="#090014" stop-opacity="0"/></linearGradient></defs>
+ <path d="M0 14H1200" stroke="url(#g)" stroke-width="3"/>
+ <path d="M560 14l20-9 20 9-20 9z" fill="#c084fc"><animate attributeName="opacity" values=".35;1;.35" dur="2s" repeatCount="indefinite"/></path>
+</svg>

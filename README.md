@@ -1,104 +1,103 @@
-<h1 align="center">Hi 👋, I'm Kohin</h1>
-<h3 align="center">Exploring the art of the web and the intelligence of tomorrow. 🌐🤖</h3>
+<div align="center">
 
-* 🔭 I’m currently working on **Building personal projects and turning ideas into practical solutions. 🚀**
+<img src="assets/banner.png" alt="Purple neon futuristic developer banner" width="100%" />
 
-* 🌱 I’m currently learning **Modern web technologies and the evolving world of AI. 🌐🤖**
+# <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=28&pause=1000&color=A970FF&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Kohin+Ibn+Nahar;Full+Stack+Developer;Building+Ideas+Into+Reality" alt="Typing introduction" />
 
-* 👯 I’m looking to collaborate on **Open-source projects and interesting ideas where I can learn and contribute. 🤝**
+### `Full Stack Developer` · `Lifelong Learner` · `Problem Solver`
 
-* 🤝 I’m looking for help with **Exploring better ways to build, learn, and solve problems. 💡**
-
-* 📫 How to reach me **[sheikhkohinurrahman@gmail.com](mailto:sheikhkohinurrahman@gmail.com)**
-
-## 👨‍💻 About Me
-
-Hi, I'm **Kohin** 👋 — a curious developer passionate about **web development, AI, and problem solving**. I enjoy building projects, exploring new technologies, and turning ideas into practical solutions. 🚀
-
-**Learn • Build • Explore • Repeat. 🌐🤖**
-
-# 🌐 Socials
-
-<p align="center">
-
-<a href="mailto:sheikhkohinurrahman@gmail.com">
-<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://t.me/Kohin_Rahman">
-<img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white"/>
-</a>
-
-<a href="https://www.kaggle.com/kohinrahman">
-<img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white"/>
-</a>
-
-<a href="https://github.com/Kohin-Ibn-Nahar">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
+<p>
+  <img src="https://img.shields.io/badge/FOCUS-Full%20Stack%20Development-8A2BE2?style=for-the-badge&labelColor=090014" />
+  <img src="https://img.shields.io/badge/THEME-Purple%20Neon-9B5DE5?style=for-the-badge&labelColor=090014" />
 </p>
 
-<br/>
+[![GitHub](https://img.shields.io/badge/GitHub-kohin--ibn--nahar-181717?style=for-the-badge&logo=github)](https://github.com/kohin-ibn-nahar)
 
-<!-- ==================== TECH STACK ==================== -->
+</div>
 
-# 💻 Tech Stack
+---
 
-<p align="center">
+## ◈ About Me
 
-<img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white"/>
-<img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white"/>
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E"/>
-<img src="https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54"/>
+```yaml
+name: Kohin Ibn Nahar
+username: kohin-ibn-nahar
+role: Full Stack Developer
+interests:
+  - Building useful web applications
+  - Learning new technologies
+  - Writing clean and maintainable code
+  - Exploring software and hardware projects
+motto: "Build with curiosity. Improve with every commit."
+```
 
-<br/>
+I enjoy turning ideas into practical digital experiences. I work across frontend and backend technologies, explore data tools, and keep learning by building.
 
-<img src="https://img.shields.io/badge/Node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white"/>
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-<img src="https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white"/>
-<img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white"/>
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-<img src="https://img.shields.io/badge/Firebase-039BE5?style=for-the-badge&logo=firebase&logoColor=white"/>
-<img src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white"/>
+<img src="assets/coding-animation.svg" alt="Animated coding terminal" width="100%" />
 
-<br/>
-
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub-121011?style=for-the-badge&logo=github&logoColor=white"/>
-<img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white"/>
-<img src="https://img.shields.io/badge/Adobe_Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white"/>
-<img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white"/>
-<img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white"/>
-<img src="https://img.shields.io/badge/Sketch-FFB387?style=for-the-badge&logo=sketch&logoColor=black"/>
-
-</p>
-
-<br/>
-
-# 📊 GitHub Stats:
+## ◈ Tech Stack
 
 <p align="center">
-
-<img src="https://github-readme-stats.shion.dev/api?username=Kohin-Ibn-Nahar&theme=github_dark&hide_border=false&include_all_commits=false&count_private=false" />
-
-<br/>
-
-<img src="https://streak-stats.demolab.com/?user=Kohin-Ibn-Nahar&theme=github_dark&hide_border=false" />
-
-<br/>
-
-<img src="https://github-readme-stats.shion.dev/api/top-langs/?username=Kohin-Ibn-Nahar&theme=github_dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact" />
-
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,python,c,cpp,java,oracle,mongodb,arduino,latex&theme=dark&perline=6" alt="Technology icons" />
 </p>
 
-### ✍️ Random Dev Quote
+### Languages, frameworks & tools
 
-<p align="center">
+| Area | Technologies |
+|---|---|
+| Frontend | HTML, CSS, JavaScript, React |
+| Programming | Python, C, C++, Java |
+| Database | Oracle, MongoDB |
+| Data & analysis | Pandas |
+| Hardware / IoT | Arduino |
+| Documentation | LaTeX |
 
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" />
+## ◈ GitHub Overview
 
-</p>
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=kohin-ibn-nahar&show_icons=true&hide_border=true&bg_color=090014&title_color=B388FF&icon_color=9B5DE5&text_color=E9DFFF&ring_color=9B5DE5" alt="GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kohin-ibn-nahar&layout=compact&hide_border=true&bg_color=090014&title_color=B388FF&text_color=E9DFFF" alt="Most used languages" />
+</div>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=kohin-ibn-nahar&hide_border=true&background=090014&ring=9B5DE5&fire=BD93F9&currStreakLabel=B388FF&sideLabels=E9DFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9B8BB8" alt="GitHub contribution streak" />
+</div>
+
+## ◈ Featured Projects
+
+> Add your best repositories here. Replace the examples below with your real project names and links.
+
+<div align="center">
+
+| Project | Description | Repository |
+|---|---|---|
+| **Project One** | Briefly explain what it does and which technologies you used. | [View project](https://github.com/kohin-ibn-nahar) |
+| **Project Two** | Briefly explain the problem it solves and your contribution. | [View project](https://github.com/kohin-ibn-nahar) |
+| **Project Three** | Briefly describe an interesting feature or technical challenge. | [View project](https://github.com/kohin-ibn-nahar) |
+
+</div>
+
+## ◈ Currently
+
+- Building and improving full-stack development skills.
+- Exploring practical projects with my technology stack.
+- Learning continuously and sharing progress through code.
+
+## ◈ Connect
+
+<div align="center">
+
+<a href="https://github.com/kohin-ibn-nahar">
+  <img src="https://img.shields.io/badge/GitHub-Follow-8A2BE2?style=for-the-badge&logo=github&logoColor=white&labelColor=090014" alt="GitHub profile" />
+</a>
+
+**Open to learning, collaboration, and interesting projects.**
+
+</div>
+
+<img src="assets/purple-divider.svg" alt="" width="100%" />
+
+<div align="center">
+  <img src="assets/footer.svg" alt="Build • Learn • Innovate" width="100%" />
+  <sub>Designed with 💜 by Kohin Ibn Nahar</sub>
+</div>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 250" role="img" aria-label="Animated purple coding terminal">
+  <defs>
+    <linearGradient id="edge" x1="0" x2="1">
+      <stop offset="0" stop-color="#6d28d9"/><stop offset=".5" stop-color="#c084fc"/><stop offset="1" stop-color="#6d28d9"/>
+    </linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect x="2" y="2" width="896" height="246" rx="18" fill="#090014" stroke="url(#edge)" stroke-width="2"/>
+  <path d="M2 48H898" stroke="#54208d" opacity=".8"/>
+  <circle cx="28" cy="25" r="6" fill="#ff5f8f"/><circle cx="50" cy="25" r="6" fill="#ffd166"/><circle cx="72" cy="25" r="6" fill="#5ee6a8"/>
+  <text x="105" y="31" fill="#bda1ef" font-family="monospace" font-size="14">~/kohin-ibn-nahar • terminal</text>
+  <g font-family="monospace" font-size="17">
+    <text x="34" y="86" fill="#c084fc">$</text><text x="56" y="86" fill="#f1e7ff"> const passion = "building";</text>
+    <text x="34" y="122" fill="#c084fc">$</text><text x="56" y="122" fill="#f1e7ff"> while (learning) {'{'}</text>
+    <text x="78" y="158" fill="#9bdeff"> build();</text>
+    <text x="78" y="190" fill="#9bdeff"> improve();</text>
+    <text x="56" y="222" fill="#f1e7ff">{'}'}</text>
+  </g>
+  <rect x="284" y="206" width="10" height="20" fill="#c084fc" filter="url(#glow)">
+    <animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/>
+  </rect>
+  <path d="M560 88h270M560 124h220M560 160h245M560 196h180" stroke="#54208d" stroke-width="7" stroke-linecap="round" opacity=".6"/>
+  <path d="M560 88h185M560 124h140M560 160h205M560 196h115" stroke="#a855f7" stroke-width="3" stroke-linecap="round" filter="url(#glow)">
+    <animate attributeName="stroke-dasharray" values="0 400;220 400;0 400" dur="4s" repeatCount="indefinite"/>
+  </path>
+</svg>

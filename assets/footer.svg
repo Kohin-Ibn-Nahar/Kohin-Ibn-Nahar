@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 130" role="img" aria-label="Build Learn Innovate">
+ <defs><linearGradient id="t"><stop stop-color="#8b5cf6"/><stop offset=".5" stop-color="#e9d5ff"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient></defs>
+ <path d="M0 18H1000M0 112H1000" stroke="#54208d" opacity=".8"/>
+ <text x="500" y="77" text-anchor="middle" font-family="monospace" font-size="34" font-weight="bold" fill="url(#t)">BUILD • LEARN • INNOVATE</text>
+ <circle cx="70" cy="65" r="4" fill="#c084fc"><animate attributeName="opacity" values=".2;1;.2" dur="1.8s" repeatCount="indefinite"/></circle>
+ <circle cx="930" cy="65" r="4" fill="#c084fc"><animate attributeName="opacity" values="1;.2;1" dur="1.8s" repeatCount="indefinite"/></circle>
+</svg>
