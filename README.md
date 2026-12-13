@@ -2,13 +2,13 @@
 
 <img src="assets/banner.png" alt="Purple neon futuristic developer banner" width="100%" />
 
-# <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=28&pause=1000&color=A970FF&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Kohin+Ibn+Nahar;Full+Stack+Developer;Building+Ideas+Into+Reality" alt="Typing introduction" />
+# <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=28&pause=1000&color=A970FF&center=true&vCenter=true&width=800&lines=Hi%2C+I'm+Kohin+Ibn+Nahar;Full+Stack+Developer;AI+%26+Machine+Learning+Enthusiast;Exploring+the+World+of+Artificial+Intelligence;Building+Ideas+Into+Reality" alt="Typing introduction" />
 
 ### `Full Stack Developer` · `Lifelong Learner` · `Problem Solver`
 
 <p>
   <img src="https://img.shields.io/badge/FOCUS-Full%20Stack%20Development-8A2BE2?style=for-the-badge&labelColor=090014" />
-  <img src="https://img.shields.io/badge/THEME-Purple%20Neon-9B5DE5?style=for-the-badge&labelColor=090014" />
+  <img src="https://img.shields.io/badge/INTEREST-AI%20Enthusiast-9B5DE5?style=for-the-badge&labelColor=090014" />
 </p>
 
 [![GitHub](https://img.shields.io/badge/GitHub-kohin--ibn--nahar-181717?style=for-the-badge&logo=github)](https://github.com/kohin-ibn-nahar)
@@ -17,40 +17,166 @@
 
 ---
 
-## ◈ About Me
 
-```yaml
-name: Kohin Ibn Nahar
-username: kohin-ibn-nahar
-role: Full Stack Developer
-interests:
-  - Building useful web applications
-  - Learning new technologies
-  - Writing clean and maintainable code
-  - Exploring software and hardware projects
-motto: "Build with curiosity. Improve with every commit."
-```
+## <h2 align="center">◈ ABOUT ME</h2>
 
-I enjoy turning ideas into practical digital experiences. I work across frontend and backend technologies, explore data tools, and keep learning by building.
+<p align="center">
+  <img src="https://img.shields.io/badge/WHO%20AM%20I-Full%20Stack%20Developer-9B5DE5?style=for-the-badge&labelColor=090014"/>
+</p>
+
+<p align="center">
+  Hi! I'm <b>Kohin Ibn Nahar</b> — a developer who loves
+  building digital experiences and exploring emerging technologies.
+  I'm passionate about <b>Web Development</b> and <b>Artificial Intelligence</b>.
+</p>
+
+<table align="center">
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center">⚡ What I Do</h3>
+      <p align="center">
+        🌐 Build modern web applications<br/>
+        💻 Explore frontend & backend development<br/>
+        🧩 Solve problems through code<br/>
+        🛠️ Experiment with software & hardware
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center">🧠 What I Explore</h3>
+      <p align="center">
+        🤖 Artificial Intelligence<br/>
+        📊 Machine Learning & Data Science<br/>
+        🚀 Modern Web Technologies<br/>
+        🔬 New tools and technologies
+      </p>
+    </td>
+  </tr>
+</table>
+
+<h3 align="center">🎯 My Philosophy</h3>
+
+<p align="center">
+  <i>"Build with curiosity. Learn with passion. Improve with every commit."</i>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/BUILD-8A2BE2?style=flat-square"/>
+  <img src="https://img.shields.io/badge/LEARN-8A2BE2?style=flat-square"/>
+  <img src="https://img.shields.io/badge-INNOVATE-8A2BE2?style=flat-square"/>
+</p>
 
 <img src="assets/coding-animation.svg" alt="Animated coding terminal" width="100%" />
+
 
 ## ◈ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,python,c,cpp,java,oracle,mongodb,arduino,latex&theme=dark&perline=6" alt="Technology icons" />
+  <!-- Programming Languages -->
+  <img src="https://img.shields.io/badge/C-8A2BE2?style=for-the-badge&logo=c&logoColor=white"/>
+  <img src="https://img.shields.io/badge/C%2B%2B-8A2BE2?style=for-the-badge&logo=cplusplus&logoColor=white"/>
+  <img src="https://img.shields.io/badge/CSS3-8A2BE2?style=for-the-badge&logo=css3&logoColor=white"/>
+  <img src="https://img.shields.io/badge/HTML5-8A2BE2?style=for-the-badge&logo=html5&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Java-8A2BE2?style=for-the-badge&logo=openjdk&logoColor=white"/>
+  <img src="https://img.shields.io/badge/JavaScript-8A2BE2?style=for-the-badge&logo=javascript&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Python-8A2BE2?style=for-the-badge&logo=python&logoColor=white"/>
+
+  <br/>
+
+  <!-- Frameworks & Libraries -->
+  <img src="https://img.shields.io/badge/Node.js-8A2BE2?style=for-the-badge&logo=node.js&logoColor=white"/>
+  <img src="https://img.shields.io/badge/React-8A2BE2?style=for-the-badge&logo=react&logoColor=white"/>
+  <img src="https://img.shields.io/badge/React_Router-8A2BE2?style=for-the-badge&logo=reactrouter&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Pandas-8A2BE2?style=for-the-badge&logo=pandas&logoColor=white"/>
+
+  <br/>
+
+  <!-- Database & Backend -->
+  <img src="https://img.shields.io/badge/MongoDB-8A2BE2?style=for-the-badge&logo=mongodb&logoColor=white"/>
+  <img src="https://img.shields.io/badge/MySQL-8A2BE2?style=for-the-badge&logo=mysql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Oracle-8A2BE2?style=for-the-badge&logo=oracle&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Firebase-8A2BE2?style=for-the-badge&logo=firebase&logoColor=white"/>
+
+  <br/>
+
+  <!-- Tools & Design -->
+  <img src="https://img.shields.io/badge/GitHub-8A2BE2?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Arduino-8A2BE2?style=for-the-badge&logo=arduino&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Adobe_Photoshop-8A2BE2?style=for-the-badge&logo=adobephotoshop&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Canva-8A2BE2?style=for-the-badge&logo=canva&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Figma-8A2BE2?style=for-the-badge&logo=figma&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Sketch-8A2BE2?style=for-the-badge&logo=sketch&logoColor=white"/>
+
+  <br/>
+
+  <!-- Documentation -->
+  <img src="https://img.shields.io/badge/LaTeX-8A2BE2?style=for-the-badge&logo=latex&logoColor=white"/>
 </p>
 
-### Languages, frameworks & tools
+### <h2 align="center">◈ TECHNOLOGY ARSENAL</h2>
 
-| Area | Technologies |
-|---|---|
-| Frontend | HTML, CSS, JavaScript, React |
-| Programming | Python, C, C++, Java |
-| Database | Oracle, MongoDB |
-| Data & analysis | Pandas |
-| Hardware / IoT | Arduino |
-| Documentation | LaTeX |
+<p align="center">
+  <i>Technologies I use, explore, and continuously learn.</i>
+</p>
+
+<table align="center">
+  <tr>
+    <td align="center" width="50%">
+      <img src="https://img.shields.io/badge/01-FRONTEND-8A2BE2?style=for-the-badge&labelColor=090014"/>
+      <br/><br/>
+      <b>Web Development</b>
+      <br/><br/>
+      HTML · CSS · JavaScript · React
+    </td>
+    <td align="center" width="50%">
+      <img src="https://img.shields.io/badge/02-PROGRAMMING-8A2BE2?style=for-the-badge&labelColor=090014"/>
+      <br/><br/>
+      <b>Core Programming</b>
+      <br/><br/>
+      Python · C · C++ · Java
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="https://img.shields.io/badge/03-DATABASE-8A2BE2?style=for-the-badge&labelColor=090014"/>
+      <br/><br/>
+      <b>Database Management</b>
+      <br/><br/>
+      Oracle · MongoDB · MySQL
+    </td>
+    <td align="center" width="50%">
+      <img src="https://img.shields.io/badge/04-DATA%20SCIENCE-8A2BE2?style=for-the-badge&labelColor=090014"/>
+      <br/><br/>
+      <b>Data & Analysis</b>
+      <br/><br/>
+      Python · Pandas
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="https://img.shields.io/badge/05-HARDWARE-8A2BE2?style=for-the-badge&labelColor=090014"/>
+      <br/><br/>
+      <b>Hardware & IoT</b>
+      <br/><br/>
+      Arduino
+    </td>
+    <td align="center" width="50%">
+      <img src="https://img.shields.io/badge/06-TOOLS-8A2BE2?style=for-the-badge&labelColor=090014"/>
+      <br/><br/>
+      <b>Development & Design</b>
+      <br/><br/>
+      Node.js · Firebase · GitHub · Figma · Canva · Photoshop · Sketch · React Router
+    </td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2">
+      <img src="https://img.shields.io/badge/07-DOCUMENTATION-8A2BE2?style=for-the-badge&labelColor=090014"/>
+      <br/><br/>
+      <b>Technical Documentation</b>
+      <br/><br/>
+      LaTeX
+    </td>
+  </tr>
+</table>
 
 ## ◈ GitHub Overview
 
@@ -63,25 +189,40 @@ I enjoy turning ideas into practical digital experiences. I work across frontend
   <img src="https://streak-stats.demolab.com?user=kohin-ibn-nahar&hide_border=true&background=090014&ring=9B5DE5&fire=BD93F9&currStreakLabel=B388FF&sideLabels=E9DFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9B8BB8" alt="GitHub contribution streak" />
 </div>
 
-## ◈ Featured Projects
 
-> Add your best repositories here. Replace the examples below with your real project names and links.
 
-<div align="center">
+## <h2 align="center">◈ CURRENTLY EXPLORING</h2>
 
-| Project | Description | Repository |
-|---|---|---|
-| **Project One** | Briefly explain what it does and which technologies you used. | [View project](https://github.com/kohin-ibn-nahar) |
-| **Project Two** | Briefly explain the problem it solves and your contribution. | [View project](https://github.com/kohin-ibn-nahar) |
-| **Project Three** | Briefly describe an interesting feature or technical challenge. | [View project](https://github.com/kohin-ibn-nahar) |
+<p align="center">
+  <i>Always learning. Always building. Always evolving.</i>
+</p>
 
-</div>
+<table align="center">
+  <tr>
+    <td align="center" width="33%">
+      <img src="https://img.shields.io/badge/01-BUILDING-8A2BE2?style=for-the-badge&labelColor=090014"/>
+      <br/><br/>
+      <h3>💻 Development</h3>
+      Building practical web applications and improving my full-stack development skills.
+    </td>
+    <td align="center" width="33%">
+      <img src="https://img.shields.io/badge/02-EXPLORING-8A2BE2?style=for-the-badge&labelColor=090014"/>
+      <br/><br/>
+      <h3>🤖 Artificial Intelligence</h3>
+      Exploring AI, Machine Learning, and emerging technologies.
+    </td>
+    <td align="center" width="33%">
+      <img src="https://img.shields.io/badge/03-LEARNING-8A2BE2?style=for-the-badge&labelColor=090014"/>
+      <br/><br/>
+      <h3>🚀 Growth</h3>
+      Learning continuously, experimenting with new tools, and growing through projects.
+    </td>
+  </tr>
+</table>
 
-## ◈ Currently
-
-- Building and improving full-stack development skills.
-- Exploring practical projects with my technology stack.
-- Learning continuously and sharing progress through code.
+<p align="center">
+  <b>BUILD</b> &nbsp; ◆ &nbsp; <b>EXPLORE</b> &nbsp; ◆ &nbsp; <b>EVOLVE</b>
+</p>
 
 ## ◈ Connect
 
