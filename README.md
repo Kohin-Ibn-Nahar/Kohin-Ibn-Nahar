@@ -21,7 +21,9 @@
 ## ◈ ABOUT ME
 
 <p align="center">
-  <img src="https://img.shields.io/badge/✦_INNOVATION_DRIVEN-6A35B5?style=flat&labelColor=transparent"/>
+  <span style="font-family: 'Orbitron', sans-serif; color: #A970FF; font-size: 22px; font-weight: 700; letter-spacing: 2px;">
+    ◈ INNOVATION DRIVEN
+  </span>
 </p>
 
 <p align="center">
