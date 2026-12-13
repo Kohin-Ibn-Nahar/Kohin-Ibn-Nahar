@@ -21,7 +21,7 @@
 ## ◈ ABOUT ME
 
 <p align="center">
-  <img src="https://img.shields.io/badge/◈_INNOVATION_DRIVEN-243B80?style=flat&labelColor=transparent"/>
+  <img src="https://img.shields.io/badge/✦_INNOVATION_DRIVEN-6A35B5?style=flat&labelColor=transparent"/>
 </p>
 
 <p align="center">
