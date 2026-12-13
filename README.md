@@ -21,7 +21,7 @@
 ## ◈ ABOUT ME
 
 <p align="center">
-  <img src="https://img.shields.io/badge/FOCUS-AI%20%26%20MACHINE%20LEARNING-9B5DE5?style=for-the-badge&labelColor=090014"/>
+  <img src="https://img.shields.io/badge/✧_BUILDING_BEYOND_LIMITS-9B5DE5?style=for-the-badge&labelColor=090014"/>
 </p>
 
 <p align="center">
@@ -84,7 +84,7 @@
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
 </p>
 
-<h3 align="center">◈ Web Development</h3>
+<h3 align="center">🌐 Web Development</h3>
 <p align="center">
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
@@ -93,7 +93,7 @@
   <img src="https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=reactrouter&logoColor=white"/>
 </p>
 
-<h3 align="center">◈ Database & Backend</h3>
+<h3 align="center">▤ Database & Backend</h3>
 <p align="center">
   <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
@@ -101,13 +101,13 @@
   <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black"/>
 </p>
 
-<h3 align="center">◈ Data & Hardware</h3>
+<h3 align="center">📊 Data & Hardware</h3>
 <p align="center">
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
   <img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white"/>
 </p>
 
-<h3 align="center">◈ Tools & Design</h3>
+<h3 align="center">⚙️ Tools & Design</h3>
 <p align="center">
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
   <img src="https://img.shields.io/badge/Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white"/>
